@@ -8,7 +8,7 @@ import {
   SimpleGrid,
 } from "@chakra-ui/react";
 import { CampaignCard } from "./CampaignCard";
-import type { Campaign } from "../types";
+import type { Campaign } from "../types/index";
 
 interface Props {
   campaigns: Campaign[];

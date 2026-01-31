@@ -1,6 +1,6 @@
 import { memo } from "react";
 import { Box, Text, Badge, HStack } from "@chakra-ui/react";
-import type { Campaign } from "../types";
+import type { Campaign } from "../types/index.ts";
 
 interface Props {
   campaign: Campaign;
